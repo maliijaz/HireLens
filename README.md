@@ -4,6 +4,8 @@ An end-to-end AI-powered tool that helps hiring teams make faster, fairer shortl
 
 **Live demo:** [hirelens-assistant.streamlit.app](https://hirelens-assistant.streamlit.app/) *(hosted on Streamlit Community Cloud's free tier — the app sleeps after inactivity, so the first load may take a few seconds to wake up)*
 
+![HireLens home page](docs/screenshot.jpg)
+
 This project is open source under the [MIT License](LICENSE) — contributions are welcome.
 
 ## Features
@@ -43,6 +45,15 @@ cp .env.example .env
 ```bash
 streamlit run app.py
 ```
+
+## Tests
+
+```bash
+pip install pytest
+pytest
+```
+
+The tests cover the scoring formula, the bias audit and session storage. They use a stand-in for the Groq API, so no key is needed.
 
 ## Project Structure
 
